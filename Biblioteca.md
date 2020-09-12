@@ -3,7 +3,7 @@
 <br/>
 <br/>
 <p>Diagrama de caso de uso</p>
-[[https://github.com/tonnycordeiro/TCC_Library/blob/master/documentation/DiagramaDeCasoDeUso.png|alt=d1]]
+[[https://github.com/tonnycordeiro/TCC_Library/blob/master/documentation/DiagramaDeCasoDeUso.png|alt=DiagramaDeCasoDeUso]]
 <p>Diagrama de classes</p>
-![dgc](https://github.com/tonnycordeiro/TCC_Library/blob/master/documentation/DiagramaDeClasses.png)
+[[https://github.com/tonnycordeiro/TCC_Library/blob/master/documentation/DiagramaDeClasses.png|alt=DiagramaDeClasses]]
 
