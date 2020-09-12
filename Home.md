@@ -1,1 +1,4 @@
-Welcome to the TCC_Library wiki!
+## **Bem vindo à Wiki do projeto TCC_Library!**
+</br>
+<p>O GPS e a bússola digital são tecnologias que, embarcadas em dispositivos móveis, estão em crescente utilização. Hoje já é possível encontrar diversas aplicações que utilizam esses recursos.</p><p>Apesar dessas tecnologias fornecerem os dados necessários para que aparelhos se comuniquem através de referências geográficas, são raras as aplicações que permitem que um dispositivo envie uma mensagem a outro pelo simples fato de estar apontando para ele. Esse trabalho de conclusão de curso (TCC) propõe a criação de uma biblioteca que atenda essa funcionalidade, baseando-se em um protocolo de aplicação e sem a necessidade de utilização de servidores externos.</p><p>A biblioteca terá sua eficácia avaliada através da implementação de um jogo, cujo código fonte será disponibilizado sob uma licença de software livre.
+
