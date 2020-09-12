@@ -1,3 +1,7 @@
+<p>
+Foi criado um protocolo de aplicação para esta biblioteca a fim de facilitar e padronizar a comunicação entre as aplicações.
+</p>
+</br>
 <p><strong>ARV </strong>[dados da aplica&ccedil;&atilde;o]</p>
 <p>Informar a presen&ccedil;a de um novo dispositivo na rede</p>
 <br/>
