@@ -3,5 +3,5 @@
 <br/>
 <br/>
 <p>Diagrama de caso de uso</p>
-
+![Diagrama de caso de uso](https://raw.githubusercontent.com/tonnycordeiro/TCC_Library/master/res/drawable-hdpi/ic_launcher.png)
 <p>Diagrama de classes</p>
